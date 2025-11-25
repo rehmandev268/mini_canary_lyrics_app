@@ -10,7 +10,7 @@ class LyricsScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text("Parole Parole — Lyrics")),
+      appBar: AppBar(title: const Text("Lyrics")),
       body: BlocBuilder<LyricsBloc, LyricsState>(
         builder: (context, state) {
           return Column(
@@ -27,8 +27,11 @@ class LyricsScreen extends StatelessWidget {
               const SizedBox(height: 12),
 
               Expanded(
-                child: ListView.builder(
+                child: ListView.separated(
+                  separatorBuilder: (context, index) =>
+                      const SizedBox(height: 8),
                   itemCount: state.lyrics.length,
+                  padding: EdgeInsets.symmetric(horizontal: 16),
                   itemBuilder: (context, index) {
                     final line = state.lyrics[index];
                     final isCurrent = state.currentLine == index;

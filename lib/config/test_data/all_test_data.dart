@@ -26,4 +26,14 @@ List<QuizQuestion> testQuizQuestions = [
     options: ["That's life", "That's love", "That's fun"],
     answerIndex: 0,
   ),
+  QuizQuestion(
+    question: "What is 'Un deux trois' in English?",
+    options: ["One two three", "Four five six", "Seven eight nine"],
+    answerIndex: 0,
+  ),
+  QuizQuestion(
+    question: "What does 'Parole parole' translate to?",
+    options: ["Words, words", "Silence, silence", "Music, music"],
+    answerIndex: 0,
+  ),
 ];
