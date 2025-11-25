@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 class AppTextButtonTheme {
   AppTextButtonTheme._();
 
-  static const Color foregroundColor = Colors.blue;
+  static const Color foregroundColor = Color(0xFF6B46C1);
   static const Color backgroundColor = Colors.transparent;
   static const Color shadowColor = Colors.transparent;
   static const double radius = 10;

@@ -29,14 +29,8 @@ class AuthenticationBloc
     try {
       emit(AuthenticationLoading());
       String? userId = _authenticationProvider.userId;
-      if (userId != null) {
-        _handleAUth(emit);
-      } else {
-        /// manual delay to show splash
-        await Future.delayed(const Duration(seconds: 2));
-        emit(AuthenticationFailure());
-      }
-    } catch (e) {
+      _handleAUth(emit);
+        } catch (e) {
       emit(AuthenticationFailure(e.toString()));
     }
   }
@@ -62,14 +56,10 @@ class AuthenticationBloc
     bool isVerified = _authenticationProvider.isVerified;
     if (isVerified) {
       UserModel? me = await _authenticationProvider.getMe();
-      if (me != null) {
-        emit(
-          AuthenticationSuccess("Welcome ${me.name}", me),
-        );
-      } else {
-        emit(AuthenticationFailure());
-      }
-    } else {
+      emit(
+        AuthenticationSuccess("Welcome ${me?.name}", me ?? UserModel(uid: "", name: "", email: "", role: UserRole.shopkeeper)),
+      );
+        } else {
       emit(AuthenticationVerification());
     }
   }

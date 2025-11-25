@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 class AppCheckboxTheme {
   AppCheckboxTheme._();
 
-  static const activeColor = Colors.blue;
+  static const activeColor = Color(0xFF6B46C1);
 
   static  CheckboxThemeData get lightTheme => CheckboxThemeData(
     shape: RoundedRectangleBorder(

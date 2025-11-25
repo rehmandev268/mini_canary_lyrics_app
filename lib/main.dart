@@ -43,6 +43,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Template Flutter Bloc',
+      debugShowCheckedModeBanner: false,
       theme: AppTheme.lightTheme,
       onGenerateRoute: AppGenerateRoute.generateRoute,
       home: BlocBuilder<AuthenticationBloc, AuthenticationState>(

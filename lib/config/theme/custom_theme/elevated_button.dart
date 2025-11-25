@@ -3,10 +3,10 @@ import 'package:flutter/material.dart';
 
 class AppElevatedButtonTheme {
   static const Color foregroundColorLightTheme = Colors.white;
-  static const Color backgroundColorLightTheme = Colors.blue;
+  static const Color backgroundColorLightTheme = Color(0xFF6B46C1);
   static const Color shadowColorLightTheme = Colors.transparent;
   static const Color foregroundColorDarkTheme = Colors.white;
-  static const Color backgroundColorDarkTheme = Colors.blue;
+  static const Color backgroundColorDarkTheme = Color(0xFF6B46C1);
   static const Color shadowColorDarkTheme = Colors.transparent;
   static const double borderRadius = 20;
 

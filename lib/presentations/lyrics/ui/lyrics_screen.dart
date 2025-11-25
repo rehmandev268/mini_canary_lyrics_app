@@ -37,7 +37,7 @@ class LyricsScreen extends StatelessWidget {
                     final isCurrent = state.currentLine == index;
 
                     return Card(
-                      color: isCurrent ? Colors.blue.shade50 : null,
+                      color: isCurrent ? Color(0xFFF3EFFF) : null,
                       child: ListTile(
                         title: Text(
                           line.foreign,
@@ -50,7 +50,7 @@ class LyricsScreen extends StatelessWidget {
                         subtitle: Text(
                           line.english,
                           style: TextStyle(
-                            color: isCurrent ? Colors.blue : Colors.grey[700],
+                            color: isCurrent ? Color(0xFF6B46C1) : Colors.grey[700],
                           ),
                         ),
                         onTap: () => context.read<LyricsBloc>().add(
@@ -62,7 +62,7 @@ class LyricsScreen extends StatelessWidget {
                 ),
               ),
               Padding(
-                padding: const EdgeInsets.all(16.0),
+                padding: const EdgeInsets.only(left: 16.0, right: 16.0, bottom: 35.0),
                 child: SizedBox(
                   width: double.infinity,
                   height: 50,

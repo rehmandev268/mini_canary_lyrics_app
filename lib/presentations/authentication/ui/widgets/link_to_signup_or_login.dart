@@ -39,9 +39,9 @@ class LinkToSignUpOrLogin extends StatelessWidget {
             style: Theme.of(context).textTheme.bodyMedium?.copyWith(
               fontSize: 14,
               fontWeight: FontWeight.w600,
-              color: Colors.blue,
+              color: Color(0xFF6B46C1),
               decoration: TextDecoration.underline,
-              decorationColor: Colors.blue,
+              decorationColor: Color(0xFF6B46C1),
               height: 1,
             ),
           ),
