@@ -5,6 +5,8 @@ import 'package:mini_canary_lyrics/presentations/quiz/bloc/quiz_bloc.dart';
 import 'package:mini_canary_lyrics/presentations/quiz/ui/quiz_screen.dart';
 
 class LyricsScreen extends StatelessWidget {
+  static const String routeName = '/lyrics';
+  
   const LyricsScreen({super.key});
 
   @override

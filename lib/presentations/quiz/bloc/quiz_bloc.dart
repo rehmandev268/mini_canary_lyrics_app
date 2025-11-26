@@ -1,7 +1,6 @@
 import 'dart:async';
 
 import 'package:equatable/equatable.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:mini_canary_lyrics/config/di/locator.dart';
 import 'package:mini_canary_lyrics/presentations/quiz/data/model/quiz_model.dart';

@@ -4,12 +4,21 @@ import 'package:mini_canary_lyrics/presentations/authentication/ui/sign_in_scree
 import 'package:mini_canary_lyrics/presentations/authentication/ui/sign_up_screen.dart';
 import 'package:mini_canary_lyrics/presentations/quiz/ui/quiz_screen.dart';
 import 'package:mini_canary_lyrics/presentations/splash_screen.dart';
+import 'package:mini_canary_lyrics/presentations/video_lyrics/ui/video_lyrics_screen.dart';
+import 'package:mini_canary_lyrics/presentations/video_lyrics/ui/caption_lyrics_screen.dart';
+import 'package:mini_canary_lyrics/presentations/lyrics/ui/lyrics_screen.dart';
 
 class AppGenerateRoute {
   AppGenerateRoute._();
 
   static Route<dynamic>? generateRoute(RouteSettings setting) {
     switch (setting.name) {
+      case VideoLyricsScreen.routeName:
+        return _navigateScreen(const VideoLyricsScreen());
+      case CaptionLyricsScreen.routeName:
+        return _navigateScreen(const CaptionLyricsScreen());
+      case LyricsScreen.routeName:
+        return _navigateScreen(const LyricsScreen());
       case QuizScreen.routeName:
         return _navigateScreen(const QuizScreen());
       case SplashScreen.routeName:

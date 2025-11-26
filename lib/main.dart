@@ -5,12 +5,10 @@ import 'package:mini_canary_lyrics/config/di/locator.dart';
 import 'package:mini_canary_lyrics/config/theme/theme.dart';
 import 'package:mini_canary_lyrics/presentations/authentication/bloc/authentication_bloc.dart';
 import 'package:mini_canary_lyrics/presentations/lyrics/bloc/lyrics_bloc.dart';
-import 'package:mini_canary_lyrics/presentations/lyrics/ui/lyrics_screen.dart';
-import 'package:mini_canary_lyrics/presentations/splash_screen.dart';
+import 'package:mini_canary_lyrics/presentations/video_lyrics/ui/video_lyrics_screen.dart';
 
 import 'config/router/app_routes.dart';
 import 'firebase_options.dart';
-import 'presentations/authentication/ui/sign_in_screen.dart';
 import 'presentations/quiz/bloc/quiz_bloc.dart';
 
 void main() async {
@@ -48,7 +46,7 @@ class MyApp extends StatelessWidget {
       onGenerateRoute: AppGenerateRoute.generateRoute,
       home: BlocBuilder<AuthenticationBloc, AuthenticationState>(
         builder: (context, state) {
-          return const LyricsScreen();
+          return const VideoLyricsScreen();
         },
       ),
     );
